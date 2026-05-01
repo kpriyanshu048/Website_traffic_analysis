@@ -113,14 +113,8 @@ The goal is to understand which factors drive user engagement and conversions.
 
 ---
 
-## 📁 Project Structure
-
-```
-├── data/
-├── notebook/
-├── model/
-├── README.md
-```
+## 📁 Files in Repository
+website_traffic_analysis.ipynb – Complete workflow
 
 ---
 
